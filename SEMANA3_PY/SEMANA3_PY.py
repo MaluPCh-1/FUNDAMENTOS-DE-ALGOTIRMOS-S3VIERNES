@@ -4,4 +4,7 @@ def ejer1(): #Despues hay una sangria que significa que pertenence al ejercicio
 
     print(f"\n{nombre}, bienvenido al curso FA de {carrera}")
 
-ejer1()
+def ejer2():
+    print("\"Marilu\"") #Para comillas  dobles """"
+
+ejer2()

@@ -16,18 +16,20 @@ namespace SEMANA1_C_
 
         static void ejerc1() //Para hacer mas ejercicios en un mismo programa sin crear nada mas. (PRIMER PASO)
         {
-
             string nombre, carrera;
 
             Console.WriteLine("Ingrese su nombre");
             nombre = Console.ReadLine();
-
             Console.WriteLine("Ingrese su carrera");
             carrera = Console.ReadLine();
 
             Console.WriteLine($"{nombre}, bienvenido al curso FA de {carrera}");
-            
 
+        }
+
+        static void ejerc2()
+        {
+            Console.WriteLine("\"Marilu\"");
         }
 
     }
